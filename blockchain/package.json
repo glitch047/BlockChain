@@ -1,0 +1,13 @@
+{
+  "name": "escrow-blockchain",
+  "version": "1.0.0",
+  "description": "Smart contracts for Web3 Freelance Escrow",
+  "scripts": {
+    "test": "npx hardhat test",
+    "compile": "npx hardhat compile"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.19.0"
+  }
+}
