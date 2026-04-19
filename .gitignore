@@ -1,0 +1,20 @@
+# Node dependencies (Crucial!)
+node_modules/
+blockchain/node_modules/
+frontend/node_modules/
+
+# Hardhat auto-generated files
+blockchain/artifacts/
+blockchain/cache/
+blockchain/typechain/
+blockchain/typechain-types/
+blockchain/coverage/
+blockchain/coverage.json
+
+# Frontend / Vite build files
+frontend/dist/
+frontend/.vite-temp/
+frontend/.vite/
+
+# Environment variables (Never push your private keys!)
+.env
