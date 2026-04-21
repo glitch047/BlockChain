@@ -28,16 +28,16 @@ Consortium networks are managed by a group of pre-approved organizations.
 
 ## Core Pillars: Scalability, Security, and Privacy
 
-### 🚀 Scalability
+### Scalability
 - **Independent Contract Deployments**: Instead of maintaining one massive, congested "Escrow Hub" contract mapping thousands of simultaneous jobs, this architecture takes an innovative decentralized approach. **Every individual freelance agreement deploys a brand new, completely sovereign, independently hosted `Escrow` smart contract**. 
 - **State Isolation**: This effectively fragments state data across the network, preventing mapping/array bloat on a single mega-contract. Logic execution for one gig has zero structural impact on the access queries of another.
 
-### 🛡️ Security
+### Security
 - **Explicit State Management**: The contract restricts operational logic strictly using EVM enumerations (`Created`, `Funded`, `WorkSubmitted`, `Completed`, `Refunded`).
 - **Modifier Restrictions**: Robust custom modifiers (e.g., `inState(State.Funded)`, `onlyClient()`) enforce strict access control. This guarantees that destructive or payout functions, like `approveWork()`, can *only* be executed by the authorized client, and *only* in the mathematically correct lifecycle phase.
 - **Isolated Risk Profile**: Because every escrow interaction is an independent micro-contract, an unlikely critical vulnerability in one transaction's state cannot recursively drain the aggregate funds of other active users.
 
-### 🕵️ Privacy
+### Privacy
 - **Pseudo-Anonymity**: The platform securely routes substantial financial value relying solely on public EVM wallet addresses. Zero real-world tracking, banking details, KYC verifications, or email addresses are stored or necessary to operate the application.
 - **Transparent Verifiability**: While physical identities stay hidden, the locked amounts, addresses involved, and cryptographic state definitions are entirely public on the ledger—allowing freelancers and clients to verify, beyond a shadow of a doubt, that the money actually exists in escrow before work begins.
 
